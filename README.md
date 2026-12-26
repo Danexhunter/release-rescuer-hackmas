@@ -2,6 +2,12 @@
 
 A small, evidence-first personal release-readiness agent built on Fly.io Sprites for Hack-mas 2026. It reports a release as **BLOCKED** when required evidence is missing, stale, contradictory, or attached to the wrong commit, and **READY FOR REVIEW** only after all required checks are verified. It never deploys or merges code itself.
 
+## Try the live release-audit lab (V3)
+
+**[Run the live audit](https://release-rescuer-hackmas-cal4b.sprites.app/?v=3)**. The Sprite now evaluates six synthetic scenarios with the actual original Python release gate on demand, provides a run ID, timestamp, decision trace and downloadable result, and lets you try a corrected fixture. No public request can invoke a connector or modify a real release. The fixed historical Pinecone evidence is independently protected by receipt hashes.
+
+Reproduce the [V3 runtime and tests](demo_v3/README.md). The original verified source and historical receipts remain unchanged, as does the submitted demo URL.
+
 ## Try the interactive demo
 
 **[Open Release Rescuer](https://release-rescuer-hackmas-cal4b.sprites.app/)**. Start the 20-second walkthrough to see the missing check, the recorded evidence verification, and the release-readiness decision. You can also select six offline policy scenarios and inspect the genuine saved Pinecone receipts.
