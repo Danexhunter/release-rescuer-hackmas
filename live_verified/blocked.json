@@ -1,0 +1,30 @@
+{
+  "repo": "example/release-demo",
+  "head": "6cfc93d2761f91bd63bcf1f578c4d1e4d33c8510",
+  "mode": "connector",
+  "captured_at": "2026-12-26T09:27:46.828326+00:00",
+  "status": "BLOCKED",
+  "next_action": "Run or repair release-manifest on current commit",
+  "blockers": [
+    {
+      "reason": "Required check: release-manifest",
+      "action": "Run or repair release-manifest on current commit",
+      "link": "https://github.com/example/release-demo/commit/6cfc93d2761f91bd63bcf1f578c4d1e4d33c8510/checks"
+    }
+  ],
+  "evidence": [
+    {
+      "check": "unit-tests",
+      "status": "passed",
+      "link": "https://github.com/example/release-demo/commit/6cfc93d2761f91bd63bcf1f578c4d1e4d33c8510/checks"
+    },
+    {
+      "check": "release-manifest",
+      "status": "missing",
+      "link": "https://github.com/example/release-demo/commit/6cfc93d2761f91bd63bcf1f578c4d1e4d33c8510/checks"
+    }
+  ],
+  "demo_note": "Synthetic release payload, actual local checks and live Pinecone read; not a GitHub CI integration.",
+  "evidence_id": "e6ea7b26bcb60e9-blocked",
+  "evidence_sha256": "2bcb909ff419fbe6ffb3a3ac3b20a7034aa36568a5ad71f5a175d2f620b74eac"
+}
