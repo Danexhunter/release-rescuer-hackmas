@@ -1,0 +1,14 @@
+test_array_bound (__main__.GateTests.test_array_bound) ... ok
+test_bad_inputs (__main__.GateTests.test_bad_inputs) ... ok
+test_clock_skew (__main__.GateTests.test_clock_skew) ... ok
+test_duplicate_json (__main__.GateTests.test_duplicate_json) ... ok
+test_no_secret_echo_on_timestamp_error (__main__.GateTests.test_no_secret_echo_on_timestamp_error) ... ok
+test_repaired_proof_journey (__main__.GateTests.test_repaired_proof_journey) ... ok
+test_schema_boundaries (__main__.GateTests.test_schema_boundaries) ... ok
+test_temporal_and_nonreplay_connector (__main__.GateTests.test_temporal_and_nonreplay_connector) ... ok
+test_valid_and_missing (__main__.GateTests.test_valid_and_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.370s
+
+OK
