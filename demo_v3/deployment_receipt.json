@@ -1,0 +1,84 @@
+{
+  "public_url": "https://release-rescuer-hackmas-cal4b.sprites.app/",
+  "six_live_cases_verified": true,
+  "runs": {
+    "missing": {
+      "status": "BLOCKED",
+      "run_id": "cd24d3b60b5c44fb9757",
+      "evaluated_at": "2026-12-26T19:11:34.603691+00:00",
+      "duration_ms": 0.132
+    },
+    "wrong": {
+      "status": "BLOCKED",
+      "run_id": "9ea1c0b98b45401c9392",
+      "evaluated_at": "2026-12-26T19:11:36.576812+00:00",
+      "duration_ms": 0.104
+    },
+    "stale": {
+      "status": "BLOCKED",
+      "run_id": "8f1dc1255a574974a95e",
+      "evaluated_at": "2026-12-26T19:11:40.616234+00:00",
+      "duration_ms": 0.131
+    },
+    "conflict": {
+      "status": "BLOCKED",
+      "run_id": "be99919ecb2f4e22b7e1",
+      "evaluated_at": "2026-12-26T19:11:43.541892+00:00",
+      "duration_ms": 0.122
+    },
+    "issue": {
+      "status": "BLOCKED",
+      "run_id": "e4c6d7e02be842b8a6fe",
+      "evaluated_at": "2026-12-26T19:11:46.470397+00:00",
+      "duration_ms": 0.096
+    },
+    "pass": {
+      "status": "READY FOR REVIEW",
+      "run_id": "deacbe745df74cbb9805",
+      "evaluated_at": "2026-12-26T19:11:49.458708+00:00",
+      "duration_ms": 0.089
+    }
+  },
+  "index_sha256": "ec46edf41c49d252e15140f84f0b600fd9e97348976365058f80bd54e77c2b81",
+  "social_sha256": "0ed52b72ae48969ea66f3d8ac60b3d51ac707798032435711f371d9cc491b1aa",
+  "proof": {
+    "verified": true,
+    "kind": "historical-connector-proof",
+    "synthetic": true,
+    "connector": "Pinecone",
+    "records": [
+      {
+        "id": "e6ea7b26bcb60e9-blocked",
+        "sha256": "2bcb909ff419fbe6ffb3a3ac3b20a7034aa36568a5ad71f5a175d2f620b74eac",
+        "status": "BLOCKED",
+        "head": "6cfc93d2761f91bd63bcf1f578c4d1e4d33c8510",
+        "captured_at": "2026-12-26T09:27:46.828326+00:00",
+        "receipt_file_sha256": "b8975f3d6dc341fc7d4c8c050d59fd5bcb24adda17dc3096ca7de7c76128b334"
+      },
+      {
+        "id": "e6ea7b26bcb60e9-ready",
+        "sha256": "fcee3d2df758b43c205378974cbeecc33da0e7ea02c096335e326b2b0a019dbf",
+        "status": "READY FOR REVIEW",
+        "head": "6cfc93d2761f91bd63bcf1f578c4d1e4d33c8510",
+        "captured_at": "2026-12-26T09:27:47.170523+00:00",
+        "receipt_file_sha256": "a3615ea9a7904527f8f197201b7b21898028149cfb413df9def9e592e6ca6691"
+      }
+    ],
+    "similarity_matches": [
+      {
+        "id": "e6ea7b26bcb60e9-ready",
+        "score": 0.632455587
+      },
+      {
+        "id": "e6ea7b26bcb60e9-blocked",
+        "score": 0.50000006
+      }
+    ],
+    "refreshed_at": null,
+    "refresh_verified": false,
+    "connector_calls_this_request": 0,
+    "note": "Historical connector reports and retrieval receipt matched their pinned file hashes and identities. Public requests do not contact Pinecone. A refresh timestamp, if present, records a separate operator-initiated read of those same historical IDs, not a new release or CI run."
+  },
+  "cache_control": "no-store, max-age=0",
+  "original_source_sha256": "20acaa44caa54f7223e242233363701de8a50284f5eefa4c4b95a3c01c8e732f"
+}
