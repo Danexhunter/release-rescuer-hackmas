@@ -1,0 +1,403 @@
+{
+  "scope": "Synthetic hand-labelled policy and stricter candidate schema tests, localhost only; no private data or connector/provider calls",
+  "baseline_sha256": "6ec15d9e6167c15672ac17b0eed33f810be231b8ae882e28e35bfbfbc574ce26",
+  "cases": [
+    {
+      "case": "valid_release",
+      "expected": "READY FOR REVIEW",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "READY FOR REVIEW"
+    },
+    {
+      "case": "missing_required",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "no_checks",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "wrong_head",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "incomplete",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "stale_exact_15_min",
+      "expected": "READY FOR REVIEW",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "READY FOR REVIEW"
+    },
+    {
+      "case": "stale_15_min_plus_1",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "future_exact_30",
+      "expected": "READY FOR REVIEW",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "READY FOR REVIEW"
+    },
+    {
+      "case": "future_31",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "future_check_31",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "future_check_30",
+      "expected": "READY FOR REVIEW",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "READY FOR REVIEW"
+    },
+    {
+      "case": "failed",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "cancelled",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "neutral",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "skipped",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "timeout",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "queued_optimistic_conclusion",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "running_no_conclusion",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "duplicate_exact",
+      "expected": "READY FOR REVIEW",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "READY FOR REVIEW"
+    },
+    {
+      "case": "duplicate_conflict",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "duplicate_status_conflict",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "newer_failure",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "older_failure",
+      "expected": "READY FOR REVIEW",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "READY FOR REVIEW"
+    },
+    {
+      "case": "wrong_sha_failure_irrelevant",
+      "expected": "READY FOR REVIEW",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "READY FOR REVIEW"
+    },
+    {
+      "case": "nonrequired_failure_irrelevant",
+      "expected": "READY FOR REVIEW",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "READY FOR REVIEW"
+    },
+    {
+      "case": "open_blocker",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "closed_blocker",
+      "expected": "READY FOR REVIEW",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "READY FOR REVIEW"
+    },
+    {
+      "case": "open_nonblocker",
+      "expected": "READY FOR REVIEW",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "READY FOR REVIEW"
+    },
+    {
+      "case": "errors_accumulate",
+      "expected": "BLOCKED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "BLOCKED"
+    },
+    {
+      "case": "bad_repo",
+      "expected": "REJECTED",
+      "baseline": "REJECTED",
+      "baseline_cli": "REJECTED",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "bad_sha",
+      "expected": "REJECTED",
+      "baseline": "REJECTED",
+      "baseline_cli": "REJECTED",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "unknown_mode",
+      "expected": "REJECTED",
+      "baseline": "REJECTED",
+      "baseline_cli": "REJECTED",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "empty_required",
+      "expected": "REJECTED",
+      "baseline": "REJECTED",
+      "baseline_cli": "REJECTED",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "duplicate_required",
+      "expected": "REJECTED",
+      "baseline": "REJECTED",
+      "baseline_cli": "REJECTED",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "naive_capture",
+      "expected": "REJECTED",
+      "baseline": "REJECTED",
+      "baseline_cli": "REJECTED",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "issues_empty_object",
+      "expected": "REJECTED",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "issues_empty_string",
+      "expected": "REJECTED",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "issues_null",
+      "expected": "REJECTED",
+      "baseline": "REJECTED",
+      "baseline_cli": "REJECTED",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "issue_missing_state",
+      "expected": "REJECTED",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "issue_missing_labels",
+      "expected": "REJECTED",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "issue_labels_object",
+      "expected": "REJECTED",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "issue_labels_string",
+      "expected": "REJECTED",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "issue_number_boolean",
+      "expected": "REJECTED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "issue_state_unknown",
+      "expected": "REJECTED",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "required_checks_string",
+      "expected": "REJECTED",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "required_checks_object",
+      "expected": "REJECTED",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "checks_object",
+      "expected": "REJECTED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "checks_bad_unrelated_row",
+      "expected": "REJECTED",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "checks_bad_head",
+      "expected": "REJECTED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "complete_integer",
+      "expected": "REJECTED",
+      "baseline": "BLOCKED",
+      "baseline_cli": "BLOCKED",
+      "candidate": "REJECTED"
+    },
+    {
+      "case": "observation_skew_exact_30",
+      "expected": "READY FOR REVIEW",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "READY FOR REVIEW"
+    },
+    {
+      "case": "observation_skew_31",
+      "expected": "REJECTED",
+      "baseline": "READY FOR REVIEW",
+      "baseline_cli": "READY FOR REVIEW",
+      "candidate": "REJECTED"
+    }
+  ],
+  "summary": {
+    "cases": 52,
+    "baseline_pass": 37,
+    "candidate_pass": 52,
+    "baseline_false_ready": 11,
+    "candidate_false_ready": 0
+  },
+  "metamorphic": {
+    "baseline_pass": 1000,
+    "candidate_pass": 1000,
+    "total": 1000
+  },
+  "http": {
+    "requests": 300,
+    "correct": 300,
+    "case_counts": {
+      "missing": 50,
+      "wrong": 50,
+      "stale": 50,
+      "conflict": 50,
+      "issue": 50,
+      "pass": 50
+    },
+    "distinct_run_ids": 300,
+    "loopback_http_median_ms": 0.564,
+    "loopback_http_p95_ms": 1.054,
+    "engine_median_ms": 0.046,
+    "engine_p95_ms": 0.147,
+    "proof_receipts_checked": 2,
+    "proof_tamper_http": 503,
+    "restored_proof_http": 200,
+    "invalid_requests_checked": 7
+  }
+}
