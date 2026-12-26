@@ -17,6 +17,7 @@
 | Original gate and connector behavior | [20 original tests](test_rescuer.py) and [connector tests](test_memory.py) |
 | Actual Pinecone connector round trip, blocked and corrected snapshots, two similarity matches | [Saved connector reports and receipts](live_verified/) |
 | Live runtime, policy and HTTP-boundary tests | [V3 reproducibility instructions](demo_v3/README.md) |
+| 300/300 correct local HTTP verdicts, 35/35 documented policy cases and 1,000/1,000 deterministic checks | [Reproducible judge audit and raw results](judge_audit/README.md) |
 
 ### How the pieces fit
 
