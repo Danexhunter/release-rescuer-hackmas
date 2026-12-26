@@ -6,7 +6,7 @@ A small, evidence-first personal release-readiness agent built on Fly.io Sprites
 
 **[Run the live audit](https://release-rescuer-hackmas-cal4b.sprites.app/?v=3)**. The Sprite now evaluates six synthetic scenarios with the actual original Python release gate on demand, provides a run ID, timestamp, decision trace and downloadable result, and lets you try a corrected fixture. No public request can invoke a connector or modify a real release. The fixed historical Pinecone evidence is independently protected by receipt hashes.
 
-Reproduce the [V3 runtime and tests](demo_v3/README.md). The original verified source and historical receipts remain unchanged, as does the submitted demo URL.
+Reproduce the [V3 runtime and tests](demo_v3/README.md). See the [public deployment receipt](demo_v3/deployment_receipt.json) for the six signed-out, live API evaluations, actual run IDs, and pinned artifact hashes. The original verified source and historical receipts remain unchanged, as does the submitted demo URL.
 
 ## Try the interactive demo
 
