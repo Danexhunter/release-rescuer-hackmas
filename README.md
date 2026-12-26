@@ -1,24 +1,43 @@
 # Release Rescuer 🎄
 
-A small, evidence-first personal release-readiness agent built on Fly.io Sprites for Hack-mas 2026. It reports a release as **BLOCKED** when required evidence is missing, stale, contradictory, or attached to the wrong commit, and **READY FOR REVIEW** only after all required checks are verified. It never deploys or merges code itself.
+**Stop bad releases before they ship.** A developer can have green tests and still be about to release the wrong artifact. Release Rescuer is an evidence-first personal release-readiness agent built on Fly.io Sprites for Hack-mas 2026. It checks whether the evidence actually belongs to the intended release, whether it is fresh, complete and consistent, and whether blockers remain. It reports **BLOCKED** or **READY FOR REVIEW**, with an explanation and next action. It never deploys or merges code itself.
 
-## Try the live release-audit lab (V3)
+## Judge the project in 60 seconds
 
-**[Run the live audit](https://release-rescuer-hackmas-cal4b.sprites.app/?v=3)**. The Sprite now evaluates six synthetic scenarios with the actual original Python release gate on demand, provides a run ID, timestamp, decision trace and downloadable result, and lets you try a corrected fixture. No public request can invoke a connector or modify a real release. The fixed historical Pinecone evidence is independently protected by receipt hashes.
+**[Open the live release-audit lab on Fly.io](https://release-rescuer-hackmas-cal4b.sprites.app/?v=3)**, no account required.
 
-Reproduce the [V3 runtime and tests](demo_v3/README.md). See the [public deployment receipt](demo_v3/deployment_receipt.json) for the six signed-out, live API evaluations, actual run IDs, and pinned artifact hashes. The original verified source and historical receipts remain unchanged, as does the submitted demo URL.
+1. Select **Run a live release audit** and run the missing-manifest scenario. See the gate block a release even though its unit check passes.
+2. Choose an evidence mismatch or contradictory-check scenario. See why a green check from an older commit is not a valid release decision.
+3. Press **Try corrected fixture & recheck**. A second actual evaluation returns a fresh run ID and READY FOR REVIEW only when the required evidence is present and valid.
+4. **Inspect verified evidence** to see the two previously written and retrieved Pinecone records; **Download audit JSON** to inspect the fresh decision and its provenance.
 
-## Try the interactive demo
+| What you can verify | Evidence |
+| --- | --- |
+| Six live server-executed scenarios: five deliberately blocked, one ready for review | [Signed-out deployment checks and unique run IDs](demo_v3/deployment_receipt.json) |
+| Original gate and connector behavior | [20 original tests](test_rescuer.py) and [connector tests](test_memory.py) |
+| Actual Pinecone connector round trip, blocked and corrected snapshots, two similarity matches | [Saved connector reports and receipts](live_verified/) |
+| Live runtime, policy and HTTP-boundary tests | [V3 reproducibility instructions](demo_v3/README.md) |
 
-**[Open Release Rescuer](https://release-rescuer-hackmas-cal4b.sprites.app/)**. Start the 20-second walkthrough to see the missing check, the recorded evidence verification, and the release-readiness decision. You can also select six offline policy scenarios and inspect the genuine saved Pinecone receipts.
+### How the pieces fit
 
-The updated interface is reproducible from [`demo_v2/`](demo_v2/README.md); the original verified agent source and receipts are unchanged.
+```mermaid
+flowchart LR
+    A[Fixture and artifact] --> B[Hash and schema checks]
+    B --> C[Release gate]
+    C --> D[BLOCKED or READY FOR REVIEW]
+    D --> E[Action and audit JSON]
+    F[Historical Pinecone receipts] --> G[Hash-verified evidence vault]
+```
+
+The public lab executes the deterministic Python gate on the Sprite against controlled synthetic fixtures. It does not contact providers or make changes to real repositories, and it does not claim that a simulated release was deployed. Pinecone stores and retrieves evidence in the separate, verified connector experiment. This boundary lets judges reproduce the decision safely without access to private credentials or real deployments.
+
+The original submitted demo link remains valid. See the [six live evaluations](demo_v3/deployment_receipt.json), [V3 runtime and tests](demo_v3/README.md), and [V2 archive](demo_v2/README.md).
 
 ## Demonstrated on a real Sprite
 
 On December 26, 2026, all 20 unit tests passed in the Sprite. The demonstration ran local tests against a synthetic release payload, recorded two snapshots through a real, scoped Pinecone Sprites connector, fetched both back, verified their SHA-256 digests and same-commit identity, and transitioned from BLOCKED to READY FOR REVIEW when the missing manifest check passed. The similarity query retrieved two evidence records. The receipts and the deployed source hashes are in [`live_verified/`](live_verified/).
 
-This is a synthetic, reproducible CI example, not a live GitHub integration or a claim that a real release was deployed. No external model calls, user data or credentials are included. Development and testing used Fly's no-card welcome credit and Pinecone Starter; the public demo reads static verified artifacts, rather than giving visitors access to the connector or compute.
+This is a synthetic, reproducible CI example, not a live GitHub integration or a claim that a real release was deployed. No external model calls, user data or credentials are included. Development and testing used Fly's no-card welcome credit and Pinecone Starter; the public demo executes fixed fixture evaluations and serves verified historical artifacts, rather than granting visitors access to the provider connector or arbitrary compute.
 
 ## Run locally
 
