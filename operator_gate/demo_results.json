@@ -1,0 +1,195 @@
+{
+  "title": "Reject, recover, review",
+  "scope": "Synthetic local operator candidate; no connector authentication or deployment",
+  "fixture_clock": "2026-12-26T19:00:00Z",
+  "steps": [
+    {
+      "phase": "Malformed issue feed",
+      "input": {
+        "repo": "example/release-demo",
+        "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "mode": "fixture",
+        "captured_at": "2026-12-26T18:59:00Z",
+        "complete": true,
+        "required_checks": [
+          "unit-tests",
+          "release-manifest"
+        ],
+        "issues": {},
+        "checks": [
+          {
+            "name": "unit-tests",
+            "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "status": "completed",
+            "conclusion": "success",
+            "observed_at": "2026-12-26T18:58:50Z"
+          },
+          {
+            "name": "release-manifest",
+            "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "status": "completed",
+            "conclusion": "success",
+            "observed_at": "2026-12-26T18:58:50Z"
+          }
+        ]
+      },
+      "v3": "READY FOR REVIEW",
+      "v4_exit": 3,
+      "v4_report": {
+        "version": "v4-operator-candidate",
+        "source": "operator-supplied JSON; authenticity not verified",
+        "mode": "local-only",
+        "input_sha256": "cc78fdd759f5a4a1bdf105fa15a563192d487c6348793f849af826e6ac857a81",
+        "evaluated_at": "2026-12-26T19:00:00+00:00",
+        "connector_calls": 0,
+        "model_calls": 0,
+        "release_writes": 0,
+        "status": "REJECTED",
+        "validation": "rejected",
+        "reason": "Issues array required",
+        "next_action": "Repair and independently verify the evidence, then resubmit locally",
+        "blockers": [],
+        "evidence": []
+      }
+    },
+    {
+      "phase": "Corrected feed reveals open blocker",
+      "input": {
+        "repo": "example/release-demo",
+        "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "mode": "fixture",
+        "captured_at": "2026-12-26T18:59:00Z",
+        "complete": true,
+        "required_checks": [
+          "unit-tests",
+          "release-manifest"
+        ],
+        "issues": [
+          {
+            "number": 7,
+            "state": "open",
+            "labels": [
+              "release-blocker"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "name": "unit-tests",
+            "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "status": "completed",
+            "conclusion": "success",
+            "observed_at": "2026-12-26T18:58:50Z"
+          },
+          {
+            "name": "release-manifest",
+            "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "status": "completed",
+            "conclusion": "success",
+            "observed_at": "2026-12-26T18:58:50Z"
+          }
+        ]
+      },
+      "v3": "BLOCKED",
+      "v4_exit": 2,
+      "v4_report": {
+        "version": "v4-operator-candidate",
+        "source": "operator-supplied JSON; authenticity not verified",
+        "mode": "local-only",
+        "input_sha256": "946879388f786ac8be50abf9d82713517e4df7c6149c2a3426ebbcde1c5b521f",
+        "evaluated_at": "2026-12-26T19:00:00+00:00",
+        "connector_calls": 0,
+        "model_calls": 0,
+        "release_writes": 0,
+        "status": "BLOCKED",
+        "validation": "accepted",
+        "supplied_evidence_mode": "fixture",
+        "next_action": "Resolve issue #7",
+        "blockers": [
+          {
+            "reason": "Open release blocker #7",
+            "action": "Resolve issue #7"
+          }
+        ],
+        "evidence": [
+          {
+            "check": "unit-tests",
+            "status": "passed"
+          },
+          {
+            "check": "release-manifest",
+            "status": "passed"
+          }
+        ],
+        "evidence_authenticity": "not verified; independently authenticate source before approval"
+      }
+    },
+    {
+      "phase": "Corrected feed confirms blocker closed",
+      "input": {
+        "repo": "example/release-demo",
+        "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "mode": "fixture",
+        "captured_at": "2026-12-26T18:59:00Z",
+        "complete": true,
+        "required_checks": [
+          "unit-tests",
+          "release-manifest"
+        ],
+        "issues": [
+          {
+            "number": 7,
+            "state": "closed",
+            "labels": [
+              "release-blocker"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "name": "unit-tests",
+            "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "status": "completed",
+            "conclusion": "success",
+            "observed_at": "2026-12-26T18:58:50Z"
+          },
+          {
+            "name": "release-manifest",
+            "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "status": "completed",
+            "conclusion": "success",
+            "observed_at": "2026-12-26T18:58:50Z"
+          }
+        ]
+      },
+      "v3": "READY FOR REVIEW",
+      "v4_exit": 0,
+      "v4_report": {
+        "version": "v4-operator-candidate",
+        "source": "operator-supplied JSON; authenticity not verified",
+        "mode": "local-only",
+        "input_sha256": "49b55b0b0afa7c36b545ce4c66183c7e0beb3319919e35c4a4991a5432f5319e",
+        "evaluated_at": "2026-12-26T19:00:00+00:00",
+        "connector_calls": 0,
+        "model_calls": 0,
+        "release_writes": 0,
+        "status": "READY FOR REVIEW",
+        "validation": "accepted",
+        "supplied_evidence_mode": "fixture",
+        "next_action": "Review the evidence and approve release manually",
+        "blockers": [],
+        "evidence": [
+          {
+            "check": "unit-tests",
+            "status": "passed"
+          },
+          {
+            "check": "release-manifest",
+            "status": "passed"
+          }
+        ],
+        "evidence_authenticity": "not verified; independently authenticate source before approval"
+      }
+    }
+  ]
+}
