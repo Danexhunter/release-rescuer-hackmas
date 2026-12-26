@@ -19,6 +19,12 @@
 | Live runtime, policy and HTTP-boundary tests | [V3 reproducibility instructions](demo_v3/README.md) |
 | 300/300 correct local HTTP verdicts, 35/35 documented policy cases and 1,000/1,000 deterministic checks | [Reproducible judge audit and raw results](judge_audit/README.md) |
 
+## Next-step operator workflow (isolated V4 candidate)
+
+The new [operator gate](operator_gate/README.md) demonstrates a local, bounded evidence-intake workflow with explicit rejection reasons. In the measured three-step synthetic example, malformed issue data is **REJECTED**, the corrected feed reveals an actual synthetic blocker (**BLOCKED**), and the feed confirming closure returns **READY FOR REVIEW**. Nine subprocess test methods passed; [reproduce the actual comparison](operator_gate/demo_results.json) with `python3 operator_gate/demo_report.py`.
+
+This separate candidate is not deployed and does not authenticate the source of operator-supplied evidence. The public V3 uses only controlled fixtures. No release is ever automatically deployed.
+
 ### How the pieces fit
 
 ```mermaid
