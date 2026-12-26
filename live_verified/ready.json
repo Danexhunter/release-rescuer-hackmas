@@ -1,0 +1,24 @@
+{
+  "repo": "example/release-demo",
+  "head": "6cfc93d2761f91bd63bcf1f578c4d1e4d33c8510",
+  "mode": "connector",
+  "captured_at": "2026-12-26T09:27:47.170523+00:00",
+  "status": "READY FOR REVIEW",
+  "next_action": "Review the evidence and approve release manually",
+  "blockers": [],
+  "evidence": [
+    {
+      "check": "unit-tests",
+      "status": "passed",
+      "link": "https://github.com/example/release-demo/commit/6cfc93d2761f91bd63bcf1f578c4d1e4d33c8510/checks"
+    },
+    {
+      "check": "release-manifest",
+      "status": "passed",
+      "link": "https://github.com/example/release-demo/commit/6cfc93d2761f91bd63bcf1f578c4d1e4d33c8510/checks"
+    }
+  ],
+  "demo_note": "Synthetic release payload, actual local checks and live Pinecone read; not a GitHub CI integration.",
+  "evidence_id": "e6ea7b26bcb60e9-ready",
+  "evidence_sha256": "fcee3d2df758b43c205378974cbeecc33da0e7ea02c096335e326b2b0a019dbf"
+}
