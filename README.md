@@ -25,6 +25,10 @@ The new [operator gate](operator_gate/README.md) demonstrates a local, bounded e
 
 This separate candidate is not deployed and does not authenticate the source of operator-supplied evidence. The public V3 uses only controlled fixtures. No release is ever automatically deployed.
 
+### Explain what changed between release decisions
+
+[Release Review](release_review/README.md) compares two sanitized snapshots for the same commit and required-check policy. It separates cleared, introduced and unresolved blockers and flags missing or incomplete evidence without mistaking it for a fix. The synthetic walkthrough proves a repair, rejects a weakened policy, and blocks an incomplete update. All 16 subprocess test methods passed; reproduce with `python3 release_review/demo.py`. This candidate is operator-local, not deployed, and does not authenticate an evidence source or authorize deployment.
+
 ### How the pieces fit
 
 ```mermaid
