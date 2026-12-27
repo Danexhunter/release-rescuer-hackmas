@@ -1,0 +1,89 @@
+{
+  "incomplete": {
+    "after_status": "BLOCKED",
+    "approval_required": true,
+    "before_status": "BLOCKED",
+    "check_changes": [
+      {
+        "after": "passed",
+        "before": "unverified",
+        "check": "unit-tests"
+      }
+    ],
+    "cleared": [],
+    "comparison_reliable": false,
+    "connector_calls": 0,
+    "current_blockers": [
+      {
+        "action": "Fetch all required pages and checks",
+        "reason": "Evidence incomplete"
+      }
+    ],
+    "current_capture": "2026-12-26T18:59:00+00:00",
+    "current_scope": "current decision evaluated at review time",
+    "current_sha256": "7a0e0347ea567cfe3cbf0fdc42c058a40157cfb2c7f616a5c09fb36365570f14",
+    "introduced": [
+      "Evidence incomplete"
+    ],
+    "next_action": "Fetch all required pages and checks",
+    "no_longer_observed_unconfirmed": [
+      "Open release blocker #7",
+      "Required check: unit-tests"
+    ],
+    "previous_capture": "2026-12-26T18:50:00+00:00",
+    "previous_scope": "historical decision evaluated at earlier capture",
+    "previous_sha256": "b79c776eeba531d683e2ddb6fe28cb8824968cc5f1dc643639e373aba4a87ffa",
+    "release_writes": 0,
+    "remaining": [],
+    "scope": "local evidence comparison; source authenticity not verified",
+    "source": "operator-supplied; independently authenticate before approval",
+    "status": "BLOCKED",
+    "version": "release-review-candidate-1"
+  },
+  "policy_drift": {
+    "approval_required": true,
+    "connector_calls": 0,
+    "current_sha256": "a88e59c9e13f221a537ed5c0af94a028c9b1eb814a399127678ee5225f0d2d77",
+    "previous_sha256": "b79c776eeba531d683e2ddb6fe28cb8824968cc5f1dc643639e373aba4a87ffa",
+    "reason": "Required-check policy changed; run a new baseline",
+    "release_writes": 0,
+    "scope": "local evidence comparison; source authenticity not verified",
+    "status": "REJECTED",
+    "version": "release-review-candidate-1"
+  },
+  "repaired": {
+    "after_status": "READY FOR REVIEW",
+    "approval_required": true,
+    "before_status": "BLOCKED",
+    "check_changes": [
+      {
+        "after": "passed",
+        "before": "unverified",
+        "check": "unit-tests"
+      }
+    ],
+    "cleared": [
+      "Open release blocker #7",
+      "Required check: unit-tests"
+    ],
+    "comparison_reliable": true,
+    "connector_calls": 0,
+    "current_blockers": [],
+    "current_capture": "2026-12-26T18:59:00+00:00",
+    "current_scope": "current decision evaluated at review time",
+    "current_sha256": "66ab908f358e75c2df701f2a5d4ca0120ab604eef855204fd11f645cdbfb62cb",
+    "introduced": [],
+    "next_action": "Review the evidence and approve release manually",
+    "no_longer_observed_unconfirmed": [],
+    "previous_capture": "2026-12-26T18:50:00+00:00",
+    "previous_scope": "historical decision evaluated at earlier capture",
+    "previous_sha256": "b79c776eeba531d683e2ddb6fe28cb8824968cc5f1dc643639e373aba4a87ffa",
+    "release_writes": 0,
+    "remaining": [],
+    "scope": "local evidence comparison; source authenticity not verified",
+    "source": "operator-supplied; independently authenticate before approval",
+    "status": "READY FOR REVIEW",
+    "version": "release-review-candidate-1"
+  },
+  "scope": "synthetic fixed-time local review; source authenticity not verified"
+}
