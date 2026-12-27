@@ -1,0 +1,21 @@
+test_connector_replay_refused (__main__.Review.test_connector_replay_refused) ... ok
+test_different_commit (__main__.Review.test_different_commit) ... ok
+test_different_repo (__main__.Review.test_different_repo) ... ok
+test_incomplete (__main__.Review.test_incomplete) ... ok
+test_malformed (__main__.Review.test_malformed) ... ok
+test_missing_check (__main__.Review.test_missing_check) ... ok
+test_new_blocker (__main__.Review.test_new_blocker) ... ok
+test_no_false_ready_for_future_check (__main__.Review.test_no_false_ready_for_future_check) ... ok
+test_policy_drift (__main__.Review.test_policy_drift) ... ok
+test_previous_incomplete (__main__.Review.test_previous_incomplete) ... ok
+test_repaired (__main__.Review.test_repaired) ... ok
+test_required_reorder (__main__.Review.test_required_reorder) ... ok
+test_reverse_clock (__main__.Review.test_reverse_clock) ... ok
+test_schema (__main__.Review.test_schema) ... ok
+test_stale (__main__.Review.test_stale) ... ok
+test_unchanged_blocker (__main__.Review.test_unchanged_blocker) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.909s
+
+OK
