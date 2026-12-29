@@ -11,6 +11,17 @@
 3. Press **Try corrected fixture & recheck**. A second actual evaluation returns a fresh run ID and READY FOR REVIEW only when the required evidence is present and valid.
 4. **Inspect verified evidence** to see the two previously written and retrieved Pinecone records; **Download audit JSON** to inspect the fresh decision and its provenance.
 
+### Recorded evidence (if the live lab is unavailable)
+
+The completed demo remains inspectable through its saved, public-safe receipts, without a running Sprite:
+
+- [1. BLOCKED — missing release manifest](live_verified/blocked.json)
+- [2. READY FOR REVIEW — manifest repaired](live_verified/ready.json)
+- [3. Pinecone retrieval — both evidence records found](live_verified/similar.json)
+- [4. Six actual server evaluations, with run IDs and timestamps](demo_v3/deployment_receipt.json)
+
+These are historical results from synthetic release fixtures, not a live evaluation or a new connector call. The Fly.io lab above remains the primary submitted demo.
+
 | What you can verify | Evidence |
 | --- | --- |
 | Six live server-executed scenarios: five deliberately blocked, one ready for review | [Signed-out deployment checks and unique run IDs](demo_v3/deployment_receipt.json) |
